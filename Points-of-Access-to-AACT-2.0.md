@@ -2,7 +2,7 @@
 
 AACT 2.0 will consist of 2 components:
 
-1.  **Database: ** A cloud-based, publicly accessible, postgres database that contains ClinicalTrials.gov data.  
+1.  **Database:** A cloud-based, publicly accessible, postgres database that contains ClinicalTrials.gov data.  
 2.  **Knowledgebase:**  A comprehensive set of documentation that includes instructions for accessing/using AACT, data dictionary, schema diagram, points to consider when conducting research, background information, etc.
  
 One of the most important aspects of AACT Phase 1 will be to make access to this information as easy as possible.
