@@ -6,3 +6,4 @@ AACT 2.0
 * [Data Dictionary](https://aact-doc-staging.herokuapp.com/)
 * [Database Schema](http://ec2-52-87-233-209.compute-1.amazonaws.com/erd.pdf)
 * How to Access & Use AACT
+
