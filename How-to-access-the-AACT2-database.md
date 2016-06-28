@@ -1,10 +1,10 @@
 ## Accessing the database
 
-URL: postgres://u6tajt5e4aid6p:pbjdnmq8irf21l9pq444rjds5ru@ec2-52-204-234-58.compute-1.amazonaws.com:5432/dbi48bf8l0n1fi
+URL: AACT2_Public_URL
 
-User: u6tajt5e4aid6p
+User: AACT2_Public_user
 
-PW: pbjdnmq8irf21l9pq444rjds5ru
+PW: AACT2_Public_password
 
 ## R
 
